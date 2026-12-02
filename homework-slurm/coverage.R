@@ -40,6 +40,7 @@ sim_one <- function(i, grid, B = 999, mu = exp(0.5)) {
   )
 }
 
+
 Sys.setenv(SBATCH_ACCOUNT = "phs7045")
 # Create the job (files only, nothing is submitted yet)
 job <- Slurm_lapply(
