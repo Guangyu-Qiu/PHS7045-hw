@@ -8,7 +8,7 @@
 #SBATCH --ntasks=4
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=1G
-#SBATCH --output=samba.chpc.utah.edu/greene-group4/Guangyu_Jian/personal/Guangyu/7045_project/coverage.out
+#SBATCH --output=coverage.out
 
 # The controller job. coverage.R does no heavy computing: slurmR submits the
 # replicates as a job array, waits for it, and collects the answers. This job
