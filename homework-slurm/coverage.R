@@ -40,6 +40,7 @@ sim_one <- function(i, grid, B = 999, mu = exp(0.5)) {
   )
 }
 
+Sys.setenv(SBATCH_ACCOUNT = "phs7045")
 # Create the job (files only, nothing is submitted yet)
 job <- Slurm_lapply(
   as.list(seq_len(nrow(grid))),
@@ -50,7 +51,6 @@ job <- Slurm_lapply(
   job_name   = "coverage-sim",
   plan       = "none",
   sbatch_opt = list(
-    account   = "phs7045",
     partition = "kingspeak",
     qos       = "kingspeak",
     nodes     = 1L,
